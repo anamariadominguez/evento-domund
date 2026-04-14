@@ -1,0 +1,2009 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260414134247XWNLEM</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260414134247W1663V</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Organizamos el evento solidario del DOMUND: matemáticas para cambiar el mundo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Situación de aprendizaje para aplicar las matemáticas en la organización de un evento solidario</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Ana María Domínguez Ríos</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Recurso educativo digital elaborado con eXeLearning que presenta una situación de aprendizaje en la que el alumnado organiza un evento solidario relacionado con el DOMUND. A través de este proyecto el alumnado aplica las matemáticas a un contexto real, elaborando presupuestos, organizando actividades y presentando sus propuestas al resto de la clase mediante herramientas digitales.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc1</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1776166927482</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mnyjxget-8szcksfxy</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Inicio</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnyjxget-8szcksfxy</odePageId>
+      <odeBlockId>block-1776161196020-f0kg82xqg</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnyjxget-8szcksfxy</odePageId>
+          <odeBlockId>block-1776161196020-f0kg82xqg</odeBlockId>
+          <odeIdeviceId>idevice-1776161196019-pvwtlzzz2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Bienvenidos al proyecto: Organizamos el evento solidario del DOMUND.</p>
+<p>En esta situación de aprendizaje vamos a trabajar en equipo para diseñar y organizar un evento solidario en nuestro centro educativo. A través de este proyecto aplicaremos las matemáticas a una situación real, gestionando un presupuesto, analizando gastos e ingresos y tomando decisiones para que el evento sea posible.</p>
+<p>Además, utilizaremos herramientas digitales como Google Sheets y Canva para organizar la información y presentar nuestras ideas.</p>
+<p>Durante el proyecto aprenderemos a:<br />- Aplicar las matemáticas a problemas reales.<br />- Trabajar en equipo y tomar decisiones.<br />- Utilizar herramientas digitales de forma responsable.<br />- Reflexionar sobre la solidaridad y el compromiso social.</p>
+<p>Al final del proyecto presentaremos nuestras propuestas de evento solidario al resto de la clase.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776161196019-pvwtlzzz2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Bienvenidos al proyecto: Organizamos el evento solidario del DOMUND.</p>\n<p>En esta situación de aprendizaje vamos a trabajar en equipo para diseñar y organizar un evento solidario en nuestro centro educativo. A través de este proyecto aplicaremos las matemáticas a una situación real, gestionando un presupuesto, analizando gastos e ingresos y tomando decisiones para que el evento sea posible.</p>\n<p>Además, utilizaremos herramientas digitales como Google Sheets y Canva para organizar la información y presentar nuestras ideas.</p>\n<p>Durante el proyecto aprenderemos a:<br />- Aplicar las matemáticas a problemas reales.<br />- Trabajar en equipo y tomar decisiones.<br />- Utilizar herramientas digitales de forma responsable.<br />- Reflexionar sobre la solidaridad y el compromiso social.</p>\n<p>Al final del proyecto presentaremos nuestras propuestas de evento solidario al resto de la clase.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnyjxget-8szcksfxy</odePageId>
+      <odeBlockId>block-1776161305045-ccgrkijrm</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnyjxget-8szcksfxy</odePageId>
+          <odeBlockId>block-1776161305045-ccgrkijrm</odeBlockId>
+          <odeIdeviceId>idevice-1776161305043-99lasmr7r</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1776161305043-99lasmr7r" title="" href="{{context_path}}/content/resources/OIP.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/OIP.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776161305043-99lasmr7r","img_0":{"img":"{{context_path}}/content/resources/OIP.jpg","thumbnail":"{{context_path}}/content/resources/OIP.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnyjxgew-b42hecvx9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación del proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnyjxgew-b42hecvx9</odePageId>
+      <odeBlockId>block-1776161789063-tzc8i8vw7</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnyjxgew-b42hecvx9</odePageId>
+          <odeBlockId>block-1776161789063-tzc8i8vw7</odeBlockId>
+          <odeIdeviceId>idevice-1776161789062-cy783gvl5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>PRESENTACIÓN DEL PROYECTO</p>
+<p>Título del proyecto<br />Organizamos el evento solidario del DOMUND: matemáticas para cambiar el mundo.</p>
+<p>Centro de interés o temática<br />Este proyecto se centra en la organización de un evento solidario en el centro educativo con motivo del DOMUND (Domingo Mundial de las Misiones). </p>
+<p>El alumnado deberá planificar dicho evento gestionando un presupuesto y tomando decisiones sobre los distintos gastos necesarios para llevarlo a cabo.</p>
+<p>Nivel educativo<br />1º de Educación Secundaria Obligatoria (ESO)</p>
+<p>Materias implicadas<br />Matemáticas (principal), Religión, Competencia Digital y Lengua Castellana.</p>
+<p>Temporalización<br />El proyecto se desarrollará aproximadamente en 5 o 6 sesiones de clase.</p>
+<p>Descripción del proyecto<br />El alumnado trabajará en grupos para diseñar un evento solidario relacionado con el DOMUND.</p>
+<p>Durante el desarrollo del proyecto deberán:<br />- Buscar y seleccionar información relevante.<br />- Identificar gastos e ingresos necesarios para el evento.<br />- Elaborar un presupuesto utilizando herramientas digitales.<br />- Organizar la información en tablas y representaciones gráficas.<br />- Diseñar una presentación final para explicar su propuesta.</p>
+<p>Este proyecto permite aplicar las matemáticas a una situación real, favoreciendo un aprendizaje significativo y el desarrollo de la competencia digital.</p>
+<p>Además, fomenta valores como la solidaridad, el trabajo en equipo y la participación responsable en la sociedad.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776161789062-cy783gvl5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>PRESENTACIÓN DEL PROYECTO</p>\n<p>Título del proyecto<br />Organizamos el evento solidario del DOMUND: matemáticas para cambiar el mundo.</p>\n<p>Centro de interés o temática<br />Este proyecto se centra en la organización de un evento solidario en el centro educativo con motivo del DOMUND (Domingo Mundial de las Misiones). </p>\n<p>El alumnado deberá planificar dicho evento gestionando un presupuesto y tomando decisiones sobre los distintos gastos necesarios para llevarlo a cabo.</p>\n<p>Nivel educativo<br />1º de Educación Secundaria Obligatoria (ESO)</p>\n<p>Materias implicadas<br />Matemáticas (principal), Religión, Competencia Digital y Lengua Castellana.</p>\n<p>Temporalización<br />El proyecto se desarrollará aproximadamente en 5 o 6 sesiones de clase.</p>\n<p>Descripción del proyecto<br />El alumnado trabajará en grupos para diseñar un evento solidario relacionado con el DOMUND.</p>\n<p>Durante el desarrollo del proyecto deberán:<br />- Buscar y seleccionar información relevante.<br />- Identificar gastos e ingresos necesarios para el evento.<br />- Elaborar un presupuesto utilizando herramientas digitales.<br />- Organizar la información en tablas y representaciones gráficas.<br />- Diseñar una presentación final para explicar su propuesta.</p>\n<p>Este proyecto permite aplicar las matemáticas a una situación real, favoreciendo un aprendizaje significativo y el desarrollo de la competencia digital.</p>\n<p>Además, fomenta valores como la solidaridad, el trabajo en equipo y la participación responsable en la sociedad.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mnyjxgew-b42hecvx9</odePageId>
+          <odeBlockId>block-1776161789063-tzc8i8vw7</odeBlockId>
+          <odeIdeviceId>idevice-1776161808838-anfir30kc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Objetivos del proyecto</p>
+<p>• Aplicar las matemáticas a situaciones reales.<br />• Desarrollar la competencia digital mediante herramientas como Google Sheets y Canva.<br />• Trabajar de forma colaborativa para resolver problemas.<br />• Organizar información y representarla mediante tablas o gráficos.<br />• Reflexionar sobre la importancia de la solidaridad.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776161808838-anfir30kc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Objetivos del proyecto</p>\n<p>• Aplicar las matemáticas a situaciones reales.<br />• Desarrollar la competencia digital mediante herramientas como Google Sheets y Canva.<br />• Trabajar de forma colaborativa para resolver problemas.<br />• Organizar información y representarla mediante tablas o gráficos.<br />• Reflexionar sobre la importancia de la solidaridad.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnyjxgex-r3gel6r67</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos y derechos digitales</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos y derechos digitales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos y derechos digitales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnyjxgex-r3gel6r67</odePageId>
+      <odeBlockId>block-1776162105389-c5e7zg5be</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnyjxgex-r3gel6r67</odePageId>
+          <odeBlockId>block-1776162105389-c5e7zg5be</odeBlockId>
+          <odeIdeviceId>idevice-1776162105387-v3xjhd04f</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>PROTECCIÓN DE DATOS Y DERECHOS DIGITALES</p>
+<p>Antes de comenzar nuestro proyecto es importante recordar que cuando utilizamos herramientas digitales también debemos cuidar nuestra seguridad y la de los demás.</p>
+<p>Durante este proyecto utilizaremos internet y algunas herramientas digitales como Google Sheets o Canva. Por ello debemos ser responsables con el uso de la información y respetar los derechos digitales de todas las personas.</p>
+<p>Es importante:<br />• Proteger nuestras contraseñas.<br />• No compartir información personal.<br />• Respetar la privacidad de los demás.<br />• Utilizar internet de forma segura y responsable.</p>
+<p>A continuación encontrarás algunos consejos importantes para proteger tus datos personales y navegar de forma segura por internet.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776162105387-v3xjhd04f","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>PROTECCIÓN DE DATOS Y DERECHOS DIGITALES</p>\n<p>Antes de comenzar nuestro proyecto es importante recordar que cuando utilizamos herramientas digitales también debemos cuidar nuestra seguridad y la de los demás.</p>\n<p>Durante este proyecto utilizaremos internet y algunas herramientas digitales como Google Sheets o Canva. Por ello debemos ser responsables con el uso de la información y respetar los derechos digitales de todas las personas.</p>\n<p>Es importante:<br />• Proteger nuestras contraseñas.<br />• No compartir información personal.<br />• Respetar la privacidad de los demás.<br />• Utilizar internet de forma segura y responsable.</p>\n<p>A continuación encontrarás algunos consejos importantes para proteger tus datos personales y navegar de forma segura por internet.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnyjxgex-r3gel6r67</odePageId>
+      <odeBlockId>block-1776162436033-kwsnxroer</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnyjxgex-r3gel6r67</odePageId>
+          <odeBlockId>block-1776162436033-kwsnxroer</odeBlockId>
+          <odeIdeviceId>idevice-1776162436031-aowo9r5jn</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1776162436031-aowo9r5jn" title="" href="{{context_path}}/content/resources/Infografía Ciberseguridad Internet Online Consejos Ilustrado Tecnológico Amarillo Violeta .png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Infografía Ciberseguridad Internet Online Consejos Ilustrado Tecnológico Amarillo Violeta .png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776162436031-aowo9r5jn","img_0":{"img":"{{context_path}}/content/resources/Infografía Ciberseguridad Internet Online Consejos Ilustrado Tecnológico Amarillo Violeta .png","thumbnail":"{{context_path}}/content/resources/Infografía Ciberseguridad Internet Online Consejos Ilustrado Tecnológico Amarillo Violeta .png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mnyjxgex-r3gel6r67</odePageId>
+          <odeBlockId>block-1776162436033-kwsnxroer</odeBlockId>
+          <odeIdeviceId>idevice-1776162464758-z4hbulw36</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Infografía sobre protección de datos y derechos digitales.<br />Autoría: Ana Domínguez Ríos.<br />Uso educativo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776162464758-z4hbulw36","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Infografía sobre protección de datos y derechos digitales.<br />Autoría: Ana Domínguez Ríos.<br />Uso educativo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnyjxgex-zj8r71xp2</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto final del alumnado</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final del alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final del alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnyjxgex-zj8r71xp2</odePageId>
+      <odeBlockId>block-1776162627203-m9p0ov3im</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnyjxgex-zj8r71xp2</odePageId>
+          <odeBlockId>block-1776162627203-m9p0ov3im</odeBlockId>
+          <odeIdeviceId>idevice-1776162627201-hdk7gd89c</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>PRODUCTO FINAL DEL PROYECTO</p>
+<p>Durante este proyecto trabajaréis en grupo para diseñar y organizar un evento solidario relacionado con el DOMUND.</p>
+<p>Para ello tendréis que elaborar dos productos digitales que os ayudarán a presentar vuestra propuesta.</p>
+<p>1. Presupuesto del evento<br />Cada grupo elaborará un presupuesto utilizando Google Sheets. En él deberéis incluir los posibles gastos e ingresos necesarios para organizar el evento solidario.</p>
+<p>2. Cartel o infografía del evento<br />Además, cada grupo diseñará un cartel o infografía utilizando Canva para presentar su propuesta de evento solidario al resto de la clase.</p>
+<p>En este cartel deberéis explicar:<br />- El tipo de evento solidario que proponéis.<br />- El objetivo del evento.<br />- El presupuesto aproximado.<br />- La información más importante para participar en la actividad.</p>
+<p>Al final del proyecto cada grupo presentará su propuesta al resto de la clase explicando el trabajo realizado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776162627201-hdk7gd89c","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>PRODUCTO FINAL DEL PROYECTO</p>\n<p>Durante este proyecto trabajaréis en grupo para diseñar y organizar un evento solidario relacionado con el DOMUND.</p>\n<p>Para ello tendréis que elaborar dos productos digitales que os ayudarán a presentar vuestra propuesta.</p>\n<p>1. Presupuesto del evento<br />Cada grupo elaborará un presupuesto utilizando Google Sheets. En él deberéis incluir los posibles gastos e ingresos necesarios para organizar el evento solidario.</p>\n<p>2. Cartel o infografía del evento<br />Además, cada grupo diseñará un cartel o infografía utilizando Canva para presentar su propuesta de evento solidario al resto de la clase.</p>\n<p>En este cartel deberéis explicar:<br />- El tipo de evento solidario que proponéis.<br />- El objetivo del evento.<br />- El presupuesto aproximado.<br />- La información más importante para participar en la actividad.</p>\n<p>Al final del proyecto cada grupo presentará su propuesta al resto de la clase explicando el trabajo realizado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnyjxgex-zj8r71xp2</odePageId>
+      <odeBlockId>block-1776162678456-x9inotj6k</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnyjxgex-zj8r71xp2</odePageId>
+          <odeBlockId>block-1776162678456-x9inotj6k</odeBlockId>
+          <odeIdeviceId>idevice-1776162678455-q3qjzbvhg</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1776162678455-q3qjzbvhg" title="" href="{{context_path}}/content/resources/OIP_1.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/OIP_1.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_1" class="imageContainer"> <a idevice-id="idevice-1776162678455-q3qjzbvhg" title="" href="{{context_path}}/content/resources/OIP_2.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/OIP_2.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776162678455-q3qjzbvhg","img_0":{"img":"{{context_path}}/content/resources/OIP_1.jpg","thumbnail":"{{context_path}}/content/resources/OIP_1.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_1":{"img":"{{context_path}}/content/resources/OIP_2.jpg","thumbnail":"{{context_path}}/content/resources/OIP_2.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mnyjxgex-zj8r71xp2</odePageId>
+          <odeBlockId>block-1776162678456-x9inotj6k</odeBlockId>
+          <odeIdeviceId>idevice-1776162711657-ddqzysrjl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Herramientas digitales que utilizaremos<br />- Google Sheets<br />- Canva</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776162711657-ddqzysrjl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Herramientas digitales que utilizaremos<br />- Google Sheets<br />- Canva</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnyjxgex-zj8r71xp2</odePageId>
+      <odeBlockId>block-1776162735384-nbl2kei82</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnyjxgex-zj8r71xp2</odePageId>
+          <odeBlockId>block-1776162735384-nbl2kei82</odeBlockId>
+          <odeIdeviceId>idevice-1776162735383-idp8m6wa9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Consejo</p>
+<p>Organizad bien vuestro trabajo en grupo. Repartid las tareas entre los miembros del equipo para poder completar el presupuesto y diseñar el cartel del evento de forma clara y creativa.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776162735383-idp8m6wa9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Consejo</p>\n<p>Organizad bien vuestro trabajo en grupo. Repartid las tareas entre los miembros del equipo para poder completar el presupuesto y diseñar el cartel del evento de forma clara y creativa.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnyjxgey-3hlff69xo</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Curación de contenidos</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnyjxgey-3hlff69xo</odePageId>
+      <odeBlockId>block-1776162861048-bfqnhpr3q</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnyjxgey-3hlff69xo</odePageId>
+          <odeBlockId>block-1776162861048-bfqnhpr3q</odeBlockId>
+          <odeIdeviceId>idevice-1776162861048-9mom7gs8y</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>CURACIÓN DE CONTENIDOS</p>
+<p>Para desarrollar este proyecto hemos seleccionado y organizado distintos recursos digitales que ayudarán al alumnado a comprender mejor las tareas que debe realizar.</p>
+<p>La curación de contenidos consiste en buscar, seleccionar, filtrar y organizar información relevante para facilitar el aprendizaje.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776162861048-9mom7gs8y","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>CURACIÓN DE CONTENIDOS</p>\n<p>Para desarrollar este proyecto hemos seleccionado y organizado distintos recursos digitales que ayudarán al alumnado a comprender mejor las tareas que debe realizar.</p>\n<p>La curación de contenidos consiste en buscar, seleccionar, filtrar y organizar información relevante para facilitar el aprendizaje.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mnyjxgey-3hlff69xo</odePageId>
+          <odeBlockId>block-1776162861048-bfqnhpr3q</odeBlockId>
+          <odeIdeviceId>idevice-1776163082717-9ffofy6x5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Herramientas utilizadas</p>
+<p>Padlet<br />Padlet se utilizará para compartir recursos relacionados con la organización del evento solidario, como ejemplos de presupuestos, ideas de actividades solidarias o información útil para el proyecto.</p>
+<p>Symbaloo<br />Symbaloo permite organizar enlaces y herramientas digitales en un tablero visual, facilitando al alumnado el acceso rápido a los recursos necesarios para realizar las actividades del proyecto.</p>
+<p>En este proyecto utilizaremos dos herramientas digitales que permiten organizar y compartir recursos de forma clara y accesible.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776163082717-9ffofy6x5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Herramientas utilizadas</p>\n<p>Padlet<br />Padlet se utilizará para compartir recursos relacionados con la organización del evento solidario, como ejemplos de presupuestos, ideas de actividades solidarias o información útil para el proyecto.</p>\n<p>Symbaloo<br />Symbaloo permite organizar enlaces y herramientas digitales en un tablero visual, facilitando al alumnado el acceso rápido a los recursos necesarios para realizar las actividades del proyecto.</p>\n<p>En este proyecto utilizaremos dos herramientas digitales que permiten organizar y compartir recursos de forma clara y accesible.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mnyjxgey-3hlff69xo</odePageId>
+          <odeBlockId>block-1776162861048-bfqnhpr3q</odeBlockId>
+          <odeIdeviceId>idevice-1776162960398-q4qrncyc5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Recursos del proyecto</p>
+<p>Padlet:<br /><a href="https://padlet.com/anamariadominguez1/proyecto-domund-recursos-para-nuestro-evento-solidario-lfknvdf3wos3frho" title="">https://padlet.com/anamariadominguez1/proyecto-domund-recursos-para-nuestro-evento-solidario-lfknvdf3wos3frho</a></p>
+<p>Symbaloo:<br /><a href="https://www.symbaloo.com/mix/herramientas-digitales-m8ei" title="">https://www.symbaloo.com/mix/herramientas-digitales-m8ei</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776162960398-q4qrncyc5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Recursos del proyecto</p>\n<p>Padlet:<br /><a href=\"https://padlet.com/anamariadominguez1/proyecto-domund-recursos-para-nuestro-evento-solidario-lfknvdf3wos3frho\" title=\"\">https://padlet.com/anamariadominguez1/proyecto-domund-recursos-para-nuestro-evento-solidario-lfknvdf3wos3frho</a></p>\n<p>Symbaloo:<br /><a href=\"https://www.symbaloo.com/mix/herramientas-digitales-m8ei\" title=\"\">https://www.symbaloo.com/mix/herramientas-digitales-m8ei</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>2</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnyjxgez-x67kvhiq7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Línea temporal del proyecto</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnyjxgez-x67kvhiq7</odePageId>
+      <odeBlockId>block-1776163208174-vg8g61i35</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnyjxgez-x67kvhiq7</odePageId>
+          <odeBlockId>block-1776163208174-vg8g61i35</odeBlockId>
+          <odeIdeviceId>idevice-1776163208173-klj2d42hz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>LÍNEA TEMPORAL DEL PROYECTO</p>
+<p>Este proyecto se desarrollará a lo largo de varias sesiones de clase. Durante este tiempo el alumnado trabajará en grupo para diseñar y organizar un evento solidario relacionado con el DOMUND.</p>
+<p>Cada sesión tiene un objetivo concreto que permitirá avanzar paso a paso en la organización del evento y en la elaboración del producto final del proyecto.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776163208173-klj2d42hz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>LÍNEA TEMPORAL DEL PROYECTO</p>\n<p>Este proyecto se desarrollará a lo largo de varias sesiones de clase. Durante este tiempo el alumnado trabajará en grupo para diseñar y organizar un evento solidario relacionado con el DOMUND.</p>\n<p>Cada sesión tiene un objetivo concreto que permitirá avanzar paso a paso en la organización del evento y en la elaboración del producto final del proyecto.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnyjxgez-x67kvhiq7</odePageId>
+      <odeBlockId>block-1776163244039-dahhod5dm</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnyjxgez-x67kvhiq7</odePageId>
+          <odeBlockId>block-1776163244039-dahhod5dm</odeBlockId>
+          <odeIdeviceId>idevice-1776163244039-6mynhqdsa</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1776163244039-6mynhqdsa" title="" href="{{context_path}}/content/resources/Gráfico Timeline Networking Empresarial Elegante Gris Claro.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Gráfico Timeline Networking Empresarial Elegante Gris Claro.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776163244039-6mynhqdsa","img_0":{"img":"{{context_path}}/content/resources/Gráfico Timeline Networking Empresarial Elegante Gris Claro.png","thumbnail":"{{context_path}}/content/resources/Gráfico Timeline Networking Empresarial Elegante Gris Claro.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mnyjxgez-x67kvhiq7</odePageId>
+          <odeBlockId>block-1776163244039-dahhod5dm</odeBlockId>
+          <odeIdeviceId>idevice-1776163291331-ojha8qpa9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Línea temporal del proyecto: Organización del evento solidario del DOMUND.<br />Elaboración propia. Ana María Domínguez Ríos.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776163291331-ojha8qpa9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Línea temporal del proyecto: Organización del evento solidario del DOMUND.<br />Elaboración propia. Ana María Domínguez Ríos.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnyjxgez-fwlv479n9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnyjxgez-fwlv479n9</odePageId>
+      <odeBlockId>block-1776163395686-f8dkeoxnj</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnyjxgez-fwlv479n9</odePageId>
+          <odeBlockId>block-1776163395686-f8dkeoxnj</odeBlockId>
+          <odeIdeviceId>idevice-1776163395685-nv2bs6eo6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>EVALUACIÓN DEL PROYECTO</p>
+<p>La evaluación de este proyecto se realizará de forma continua durante todo el proceso de aprendizaje.</p>
+<p>Se tendrán en cuenta tanto el trabajo realizado por el alumnado durante las sesiones como el producto final presentado.</p>
+<p>Para ello se utilizarán diferentes instrumentos de evaluación que permitirán valorar el aprendizaje desde distintas perspectivas.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776163395685-nv2bs6eo6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>EVALUACIÓN DEL PROYECTO</p>\n<p>La evaluación de este proyecto se realizará de forma continua durante todo el proceso de aprendizaje.</p>\n<p>Se tendrán en cuenta tanto el trabajo realizado por el alumnado durante las sesiones como el producto final presentado.</p>\n<p>Para ello se utilizarán diferentes instrumentos de evaluación que permitirán valorar el aprendizaje desde distintas perspectivas.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mnyjxgez-fwlv479n9</odePageId>
+          <odeBlockId>block-1776163395686-f8dkeoxnj</odeBlockId>
+          <odeIdeviceId>idevice-1776163404927-bmns9cwjh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Instrumentos de evaluación</p>
+<p>Para evaluar el desarrollo del proyecto se utilizarán los siguientes instrumentos:</p>
+<p>• Rúbrica de evaluación: permitirá valorar el trabajo final del alumnado teniendo en cuenta aspectos como la resolución de problemas, la representación de la información o la comunicación matemática.</p>
+<p>• Autoevaluación del alumnado: cada estudiante reflexionará sobre su propio aprendizaje, su participación en el grupo y el uso de herramientas digitales.</p>
+<p>• Lista de cotejo del docente: durante el desarrollo del proyecto el profesorado observará el trabajo del alumnado y registrará su progreso en diferentes aspectos del aprendizaje.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776163404927-bmns9cwjh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Instrumentos de evaluación</p>\n<p>Para evaluar el desarrollo del proyecto se utilizarán los siguientes instrumentos:</p>\n<p>• Rúbrica de evaluación: permitirá valorar el trabajo final del alumnado teniendo en cuenta aspectos como la resolución de problemas, la representación de la información o la comunicación matemática.</p>\n<p>• Autoevaluación del alumnado: cada estudiante reflexionará sobre su propio aprendizaje, su participación en el grupo y el uso de herramientas digitales.</p>\n<p>• Lista de cotejo del docente: durante el desarrollo del proyecto el profesorado observará el trabajo del alumnado y registrará su progreso en diferentes aspectos del aprendizaje.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnyjxgez-fwlv479n9</odePageId>
+      <odeBlockId>block-1776163597849-l0bopaozc</odeBlockId>
+      <blockName>Lista Cotejo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnyjxgez-fwlv479n9</odePageId>
+          <odeBlockId>block-1776163597849-l0bopaozc</odeBlockId>
+          <odeIdeviceId>idevice-1776163597848-7wfohciw1</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1776163597848-7wfohciw1" title="" href="{{context_path}}/content/resources/Captura de pantalla 2026-04-14 124750.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Captura de pantalla 2026-04-14 124750.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776163597848-7wfohciw1","img_0":{"img":"{{context_path}}/content/resources/Captura de pantalla 2026-04-14 124750.png","thumbnail":"{{context_path}}/content/resources/Captura de pantalla 2026-04-14 124750.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnyjxgez-fwlv479n9</odePageId>
+      <odeBlockId>block-1776163455983-yjk89nb0x</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnyjxgez-fwlv479n9</odePageId>
+          <odeBlockId>block-1776163455983-yjk89nb0x</odeBlockId>
+          <odeIdeviceId>idevice-1776163455983-ycyu59bdp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Observación del docente</p>
+<p>Durante todo el desarrollo del proyecto el profesorado utilizará una lista de cotejo para registrar aspectos como la participación del alumnado, la comprensión de las tareas y el uso adecuado de las herramientas digitales.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776163455983-ycyu59bdp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Observación del docente</p>\n<p>Durante todo el desarrollo del proyecto el profesorado utilizará una lista de cotejo para registrar aspectos como la participación del alumnado, la comprensión de las tareas y el uso adecuado de las herramientas digitales.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnyjxgez-fwlv479n9</odePageId>
+      <odeBlockId>block-1776163971280-iztw60mvp</odeBlockId>
+      <blockName>Rúbrica evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnyjxgez-fwlv479n9</odePageId>
+          <odeBlockId>block-1776163971280-iztw60mvp</odeBlockId>
+          <odeIdeviceId>idevice-1776163971278-56lmxt3j9</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1776163971278-56lmxt3j9" title="" href="{{context_path}}/content/resources/Captura de pantalla 2026-04-14 125237.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Captura de pantalla 2026-04-14 125237.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776163971278-56lmxt3j9","img_0":{"img":"{{context_path}}/content/resources/Captura de pantalla 2026-04-14 125237.png","thumbnail":"{{context_path}}/content/resources/Captura de pantalla 2026-04-14 125237.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnyjxgez-fwlv479n9</odePageId>
+      <odeBlockId>block-1776163479192-bw23mna46</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnyjxgez-fwlv479n9</odePageId>
+          <odeBlockId>block-1776163479192-bw23mna46</odeBlockId>
+          <odeIdeviceId>idevice-1776163447792-3ycrwnt1z</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Autoevaluación del alumnado</p>
+<p>Al finalizar el proyecto, cada estudiante realizará una autoevaluación en la que reflexionará sobre su participación en el trabajo en grupo, el uso de herramientas digitales y la comprensión de los contenidos trabajados.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776163447792-3ycrwnt1z","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Autoevaluación del alumnado</p>\n<p>Al finalizar el proyecto, cada estudiante realizará una autoevaluación en la que reflexionará sobre su participación en el trabajo en grupo, el uso de herramientas digitales y la comprensión de los contenidos trabajados.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnyjxgez-fwlv479n9</odePageId>
+      <odeBlockId>block-1776163869996-wiwhqe4hh</odeBlockId>
+      <blockName>Autoevaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>5</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnyjxgez-fwlv479n9</odePageId>
+          <odeBlockId>block-1776163869996-wiwhqe4hh</odeBlockId>
+          <odeIdeviceId>idevice-1776163869995-0ysf43xl2</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1776163869995-0ysf43xl2" title="" href="{{context_path}}/content/resources/Captura de pantalla 2026-04-14 125043.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Captura de pantalla 2026-04-14 125043.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776163869995-0ysf43xl2","img_0":{"img":"{{context_path}}/content/resources/Captura de pantalla 2026-04-14 125043.png","thumbnail":"{{context_path}}/content/resources/Captura de pantalla 2026-04-14 125043.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnyjxgez-fwlv479n9</odePageId>
+      <odeBlockId>block-1776164059568-48k759v36</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>6</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnyjxgf1-lz3w6v5f5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnyjxgf1-lz3w6v5f5</odePageId>
+      <odeBlockId>block-1776164476460-9otm4ydtz</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnyjxgf1-lz3w6v5f5</odePageId>
+          <odeBlockId>block-1776164476460-9otm4ydtz</odeBlockId>
+          <odeIdeviceId>idevice-1776164476459-tcg5iahh0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>GUÍA DIDÁCTICA</p>
+<p>Esta guía didáctica está dirigida al profesorado y tiene como objetivo facilitar la aplicación del proyecto en el aula.</p>
+<p>En ella se recogen los elementos principales del proyecto, así como la relación entre las tareas propuestas y los criterios de evaluación que se pretenden trabajar.</p>
+<p>El proyecto está diseñado para el alumnado de 1º de Educación Secundaria Obligatoria dentro del área de Matemáticas, integrando también la competencia digital y el trabajo en equipo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776164476459-tcg5iahh0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>GUÍA DIDÁCTICA</p>\n<p>Esta guía didáctica está dirigida al profesorado y tiene como objetivo facilitar la aplicación del proyecto en el aula.</p>\n<p>En ella se recogen los elementos principales del proyecto, así como la relación entre las tareas propuestas y los criterios de evaluación que se pretenden trabajar.</p>\n<p>El proyecto está diseñado para el alumnado de 1º de Educación Secundaria Obligatoria dentro del área de Matemáticas, integrando también la competencia digital y el trabajo en equipo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mnyjxgf1-lz3w6v5f5</odePageId>
+          <odeBlockId>block-1776164476460-9otm4ydtz</odeBlockId>
+          <odeIdeviceId>idevice-1776164486315-zpvtwzmfp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Organización del proyecto</p>
+<p>El proyecto se basa en el aprendizaje basado en problemas (ABP), en el que el alumnado debe organizar un evento solidario relacionado con el DOMUND.</p>
+<p>Durante el desarrollo del proyecto el alumnado trabajará en grupos cooperativos y realizará diferentes tareas que le permitirán aplicar los contenidos matemáticos en una situación real.</p>
+<p>Además, se utilizarán herramientas digitales como Google Sheets y Canva para elaborar el presupuesto del evento y diseñar una presentación final.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776164486315-zpvtwzmfp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Organización del proyecto</p>\n<p>El proyecto se basa en el aprendizaje basado en problemas (ABP), en el que el alumnado debe organizar un evento solidario relacionado con el DOMUND.</p>\n<p>Durante el desarrollo del proyecto el alumnado trabajará en grupos cooperativos y realizará diferentes tareas que le permitirán aplicar los contenidos matemáticos en una situación real.</p>\n<p>Además, se utilizarán herramientas digitales como Google Sheets y Canva para elaborar el presupuesto del evento y diseñar una presentación final.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnyjxgf1-lz3w6v5f5</odePageId>
+      <odeBlockId>block-1776164627299-tyz8negdn</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnyjxgf1-lz3w6v5f5</odePageId>
+          <odeBlockId>block-1776164627299-tyz8negdn</odeBlockId>
+          <odeIdeviceId>idevice-1776164627298-90a13ifja</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Relación entre tareas y criterios de evaluación</p>
+<p>A continuación se presenta la relación entre las tareas propuestas en el proyecto y los criterios de evaluación que se trabajan en el área de Matemáticas de 1º de Educación Secundaria Obligatoria.</p>
+<p>Cada una de las actividades del proyecto permite desarrollar diferentes competencias matemáticas, como la resolución de problemas, la representación de información o la comunicación matemática.</p>
+<p>Las tareas del proyecto incluyen:<br />- Presentación del reto y comprensión del problema.<br />- Búsqueda de ideas para el evento solidario.<br />- Identificación de gastos e ingresos del evento.<br />- Elaboración de un presupuesto utilizando herramientas digitales.<br />- Organización de la información en tablas y gráficos.<br />- Preparación de la presentación del evento.<br />- Exposición final del proyecto y reflexión sobre lo aprendido.</p>
+<p>En la tabla siguiente se muestra de forma detallada la relación entre estas tareas y los criterios de evaluación correspondientes.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776164627298-90a13ifja","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Relación entre tareas y criterios de evaluación</p>\n<p>A continuación se presenta la relación entre las tareas propuestas en el proyecto y los criterios de evaluación que se trabajan en el área de Matemáticas de 1º de Educación Secundaria Obligatoria.</p>\n<p>Cada una de las actividades del proyecto permite desarrollar diferentes competencias matemáticas, como la resolución de problemas, la representación de información o la comunicación matemática.</p>\n<p>Las tareas del proyecto incluyen:<br />- Presentación del reto y comprensión del problema.<br />- Búsqueda de ideas para el evento solidario.<br />- Identificación de gastos e ingresos del evento.<br />- Elaboración de un presupuesto utilizando herramientas digitales.<br />- Organización de la información en tablas y gráficos.<br />- Preparación de la presentación del evento.<br />- Exposición final del proyecto y reflexión sobre lo aprendido.</p>\n<p>En la tabla siguiente se muestra de forma detallada la relación entre estas tareas y los criterios de evaluación correspondientes.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mnyjxgf1-lz3w6v5f5</odePageId>
+          <odeBlockId>block-1776164627299-tyz8negdn</odeBlockId>
+          <odeIdeviceId>idevice-1776165613691-e0ga713wr</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1776165613691-e0ga713wr" title="" href="{{context_path}}/content/resources/Captura de pantalla 2026-04-14 132002.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Captura de pantalla 2026-04-14 132002.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_1" class="imageContainer"> <a idevice-id="idevice-1776165613691-e0ga713wr" title="" href="{{context_path}}/content/resources/Captura de pantalla 2026-04-14 132033.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Captura de pantalla 2026-04-14 132033.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776165613691-e0ga713wr","img_0":{"img":"{{context_path}}/content/resources/Captura de pantalla 2026-04-14 132002.png","thumbnail":"{{context_path}}/content/resources/Captura de pantalla 2026-04-14 132002.png","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_1":{"img":"{{context_path}}/content/resources/Captura de pantalla 2026-04-14 132033.png","thumbnail":"{{context_path}}/content/resources/Captura de pantalla 2026-04-14 132033.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnyjxgf1-lz3w6v5f5</odePageId>
+      <odeBlockId>block-1776164506433-u6cd0r94h</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnyjxgf1-lz3w6v5f5</odePageId>
+          <odeBlockId>block-1776164506433-u6cd0r94h</odeBlockId>
+          <odeIdeviceId>idevice-1776164506432-bttyrvz9d</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Recomendaciones para el profesorado</p>
+<p>Antes de comenzar el proyecto es recomendable comprobar que todos los dispositivos y herramientas digitales funcionan correctamente.</p>
+<p>En caso de que surjan problemas técnicos durante el desarrollo de las actividades, se pueden utilizar alternativas como el trabajo en papel o explicaciones en la pizarra.</p>
+<p>También es recomendable fomentar que el propio alumnado intente resolver pequeños problemas técnicos de forma autónoma o con ayuda de sus compañeros, favoreciendo así su competencia digital.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776164506432-bttyrvz9d","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Recomendaciones para el profesorado</p>\n<p>Antes de comenzar el proyecto es recomendable comprobar que todos los dispositivos y herramientas digitales funcionan correctamente.</p>\n<p>En caso de que surjan problemas técnicos durante el desarrollo de las actividades, se pueden utilizar alternativas como el trabajo en papel o explicaciones en la pizarra.</p>\n<p>También es recomendable fomentar que el propio alumnado intente resolver pequeños problemas técnicos de forma autónoma o con ayuda de sus compañeros, favoreciendo así su competencia digital.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnyjxgf1-322qdha3t</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnyjxgf1-322qdha3t</odePageId>
+      <odeBlockId>block-1776165881361-h93l6hqz4</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnyjxgf1-322qdha3t</odePageId>
+          <odeBlockId>block-1776165881361-h93l6hqz4</odeBlockId>
+          <odeIdeviceId>idevice-1776165893865-x3c5jtxiz</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Organizamos el evento solidario del DOMUND: matemáticas para cambiar el mundo</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">-</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">-</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
